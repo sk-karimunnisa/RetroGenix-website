@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        /* For tablets and below */
+        @media (max-width: 768px) {
+            body {
+                font-size: 16px;
+            }
+        }
+
+        /* For phones */
+        @media (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+        }
+
+        .logo{
+            width: 200px;
+            height: 200px;
+            margin-left: 0%;
+            border-radius: 200px;
+        }
+        img{
+            height: 200px;
+            width: 300px;
+        
+
+        }
+        body{
+            background-color: aqua;
+            font-style: italic;
+            color: rgb(177, 23, 23);
+            background-image: url(b1.jpg);
+        }
+        
+        .nav{
+            display: flex;
+            align-items: center;
+                        
+        }
+        .head1 {
+            text-align: center;
+            margin: auto;
+            font-size: 1.4rem;
+        }
+        /*.head1{
+            align-content: center;
+            justify-content: center;
+            margin-left: 10%;
+            font-size: 1.4rem;
+        }*/
+        .tab
+        {
+            display: flex;
+           width: 100%;
+           height: auto;
+        }
+        .res{
+            margin-top: 10px;
+            width: 50%;
+            text-align: center;
+        }
+        .prep{
+            margin-top: 10px;
+            width: 50%;
+            text-align: center;
+        }
+        h2{
+            text-align: center;
+            font-size: 1.9rem;
+        }
+        .b1,.b2{
+            background-color: bisque;
+            margin-top: 20px;
+            height: 5rem;
+            width: 15rem;
+            border-radius: 15px;
+            font-size: 1.7rem;
+            color: rgb(177, 23, 23);
+            transition: transform 1s ease;
+        }
+        .b1:hover,.b2:hover{
+            transform: scale(1.2);
+            background-color: rgb(202, 238, 144);
+            color: rgb(8, 129, 129);
+        }
+        /*.b2{
+            background-color: bisque;
+            height: 5rem;
+            margin-top: 20px;
+            width: 15rem;
+            border-radius: 15px;
+            font-size: 1.7rem;
+            color: rgb(177, 23, 23);
+        }*/
+        p{
+            font-size: 1.5rem;
+            color: rgb(186, 78, 10);
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <img src="logo.jpg" alt="logo" class="logo">
+        <div class="head1">
+            <h1 >WELCOME TO &nbsp; RETRO_GENIX&nbsp;  STUDY COMMUNITY</h1>
+        </div>
+        
+    </div>
+
+    <div>
+        <h2>Here you can find materials and previous papers!!</h2>
+
+        <div  class="tab">
+            <div class="res">
+                <img src="res.jpg" alt="Resources"><br>
+                <a href="Resource_regulations.html" ><button class="b1"><i class="fa-solid fa-angles-right"></i>&nbsp;Hit me</button></a>
+                <p>Grab all the Resources.</p>
+            </div>
+            <div class="prep">
+                <img src="prep.jpg" alt="previous papers"><br>
+                <a href="Prev_papers_regulations.html"  ><button class="b2"> <i class="fa-solid fa-angles-right"></i>&nbsp;Give a Tap</button></a>
+                <p>Test your knowledge once !!!</p>
+            </div>
+
+        </div>             
+
+    </div>
+</body>
+</html>
